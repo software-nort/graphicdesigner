@@ -1,0 +1,23 @@
+GraphicDesignSpark - site
+
+COMO ABRIR: descompacte o ZIP e dê dois cliques em index.html.
+
+PASTAS
+*.html                   10 páginas (textos em inglês)
+css/style.css            visual
+css/fonts.css            fontes
+js/main.js               menu, filtro, galeria, formulário
+assets/images/logo/      logo preto e branco (recortado do print)
+assets/images/portfolio/ 6 mockups de exemplo (SVG)
+assets/fonts/            Playfair Display e Montserrat, com licenças
+assets/icons/            favicon
+
+ANTES DE PUBLICAR
+1. O logo agora é vetorial (SVG), redesenhado a partir do print. Se a marca
+   tiver o arquivo original, prefira-o.
+   e o título "Sample concepts").
+3. Confira os textos de serviços, pacotes, processo e FAQ: foram propostos
+   por mim e precisam bater com o que a loja realmente oferece.
+4. O formulário não envia sozinho: ele copia a mensagem para colar no Direct.
+
+PUBLICAR: envie a pasta para Netlify, Vercel ou GitHub Pages.
